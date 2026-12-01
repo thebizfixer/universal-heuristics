@@ -2,7 +2,7 @@
 
 Canonical source for *Logical Foundations for a Theory of Universal Heuristics* by Topher Ross.
 
-The core volume will be published here as `Logical Foundations.md` at the first tagged release, after a Zenodo DOI has been reserved so the citation block is complete.
+The core volume is published here as the Edition 1.0 PDF.
 
 ## License
 
@@ -13,7 +13,7 @@ See `LICENSE` and `addendums/LICENSE`.
 
 ## How to cite
 
-The citation block in the volume will carry this repository and a Zenodo DOI. Both identifiers will be written into the text before the first release.
+Ross, T. (2026). *Logical foundations for a theory of universal heuristics*. GitHub: https://github.com/thebizfixer/universal-heuristics. Zenodo DOI: https://doi.org/10.5281/zenodo.24723327.
 
 ## Contribute
 
