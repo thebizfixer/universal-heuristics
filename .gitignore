@@ -1,0 +1,19 @@
+# Private writing workspace. Only explicitly added files are public.
+
+.hermes/
+docx/
+References/
+
+CHANGELOG.md
+Claude Reasoning Log.md
+Firestarter.md
+IDEA.md
+Outline.md
+PUBLISHING_PLAN.md
+metaphor-review.md
+ai-sections-draft.md
+*-draft.md
+
+Thumbs.db
+.DS_Store
+*.tmp
